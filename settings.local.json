@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(cd /tmp)",
+      "Bash(npm list:*)",
+      "Bash(node -e \"require\\(''''xlsx''''\\); console.log\\(''''xlsx OK''''\\)\")",
+      "Bash(npm install:*)"
+    ]
+  }
+}
